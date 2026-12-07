@@ -45,7 +45,7 @@ catalogMode: strict
 catalog:
   # Language and types
   typescript: ^7.0.2
-  "@types/node": ^24.19.2
+  "@types/node": ^24.19.4
 
   # Infrastructure. Pinned EXACTLY, unlike everything else: a provider release
   # can change a resource's schema so that an untouched program plans a
@@ -60,14 +60,14 @@ catalog:
   "@pulumi/command": 1.2.1
 
   # Repo tooling
-  "@biomejs/biome": ^2.5.15
-  "@commitlint/cli": ^21.2.3
-  "@commitlint/config-conventional": ^21.2.3
-  "@commitlint/cz-commitlint": ^21.2.3
+  "@biomejs/biome": ^2.6.9
+  "@commitlint/cli": ^21.3.0
+  "@commitlint/config-conventional": ^21.3.0
+  "@commitlint/cz-commitlint": ^21.3.0
   commitizen: ^4.3.2
   husky: ^9.1.7
   inquirer: ^12.11.1
-  lint-staged: ^17.6.0
+  lint-staged: ^17.6.3
 
 peerDependencyRules:
   allowedVersions:
